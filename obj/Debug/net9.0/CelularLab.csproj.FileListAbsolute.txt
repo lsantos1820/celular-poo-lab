@@ -1,0 +1,14 @@
+D:\CelularLab\CelularLab\bin\Debug\net9.0\CelularLab.exe
+D:\CelularLab\CelularLab\bin\Debug\net9.0\CelularLab.deps.json
+D:\CelularLab\CelularLab\bin\Debug\net9.0\CelularLab.runtimeconfig.json
+D:\CelularLab\CelularLab\bin\Debug\net9.0\CelularLab.dll
+D:\CelularLab\CelularLab\bin\Debug\net9.0\CelularLab.pdb
+D:\CelularLab\CelularLab\obj\Debug\net9.0\CelularLab.GeneratedMSBuildEditorConfig.editorconfig
+D:\CelularLab\CelularLab\obj\Debug\net9.0\CelularLab.AssemblyInfoInputs.cache
+D:\CelularLab\CelularLab\obj\Debug\net9.0\CelularLab.AssemblyInfo.cs
+D:\CelularLab\CelularLab\obj\Debug\net9.0\CelularLab.csproj.CoreCompileInputs.cache
+D:\CelularLab\CelularLab\obj\Debug\net9.0\CelularLab.dll
+D:\CelularLab\CelularLab\obj\Debug\net9.0\refint\CelularLab.dll
+D:\CelularLab\CelularLab\obj\Debug\net9.0\CelularLab.pdb
+D:\CelularLab\CelularLab\obj\Debug\net9.0\CelularLab.genruntimeconfig.cache
+D:\CelularLab\CelularLab\obj\Debug\net9.0\ref\CelularLab.dll
